@@ -1,0 +1,17 @@
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Infrastructure\bin\Debug\net8.0\SmartAuditorium.Infrastructure.deps.json
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Infrastructure\bin\Debug\net8.0\SmartAuditorium.Infrastructure.dll
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Infrastructure\bin\Debug\net8.0\SmartAuditorium.Infrastructure.pdb
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Infrastructure\bin\Debug\net8.0\SmartAuditorium.Application.dll
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Infrastructure\bin\Debug\net8.0\SmartAuditorium.Domain.dll
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Infrastructure\bin\Debug\net8.0\SmartAuditorium.Application.pdb
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Infrastructure\bin\Debug\net8.0\SmartAuditorium.Domain.pdb
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Infrastructure\obj\Debug\net8.0\SmartAuditorium.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Infrastructure\obj\Debug\net8.0\SmartAuditorium.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Infrastructure\obj\Debug\net8.0\SmartAuditorium.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Infrastructure\obj\Debug\net8.0\SmartAuditorium.Infrastructure.AssemblyInfo.cs
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Infrastructure\obj\Debug\net8.0\SmartAuditorium.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Infrastructure\obj\Debug\net8.0\SmartAud.45D86116.Up2Date
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Infrastructure\obj\Debug\net8.0\SmartAuditorium.Infrastructure.dll
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Infrastructure\obj\Debug\net8.0\refint\SmartAuditorium.Infrastructure.dll
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Infrastructure\obj\Debug\net8.0\SmartAuditorium.Infrastructure.pdb
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Infrastructure\obj\Debug\net8.0\ref\SmartAuditorium.Infrastructure.dll

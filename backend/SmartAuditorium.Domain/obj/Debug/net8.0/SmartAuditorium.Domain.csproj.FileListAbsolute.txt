@@ -1,0 +1,11 @@
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Domain\bin\Debug\net8.0\SmartAuditorium.Domain.deps.json
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Domain\bin\Debug\net8.0\SmartAuditorium.Domain.dll
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Domain\bin\Debug\net8.0\SmartAuditorium.Domain.pdb
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Domain\obj\Debug\net8.0\SmartAuditorium.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Domain\obj\Debug\net8.0\SmartAuditorium.Domain.AssemblyInfoInputs.cache
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Domain\obj\Debug\net8.0\SmartAuditorium.Domain.AssemblyInfo.cs
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Domain\obj\Debug\net8.0\SmartAuditorium.Domain.csproj.CoreCompileInputs.cache
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Domain\obj\Debug\net8.0\SmartAuditorium.Domain.dll
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Domain\obj\Debug\net8.0\refint\SmartAuditorium.Domain.dll
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Domain\obj\Debug\net8.0\SmartAuditorium.Domain.pdb
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Domain\obj\Debug\net8.0\ref\SmartAuditorium.Domain.dll

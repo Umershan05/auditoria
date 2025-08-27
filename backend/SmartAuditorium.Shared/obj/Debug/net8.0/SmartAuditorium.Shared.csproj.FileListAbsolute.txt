@@ -1,0 +1,11 @@
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Shared\bin\Debug\net8.0\SmartAuditorium.Shared.deps.json
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Shared\bin\Debug\net8.0\SmartAuditorium.Shared.dll
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Shared\bin\Debug\net8.0\SmartAuditorium.Shared.pdb
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Shared\obj\Debug\net8.0\SmartAuditorium.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Shared\obj\Debug\net8.0\SmartAuditorium.Shared.AssemblyInfoInputs.cache
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Shared\obj\Debug\net8.0\SmartAuditorium.Shared.AssemblyInfo.cs
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Shared\obj\Debug\net8.0\SmartAuditorium.Shared.csproj.CoreCompileInputs.cache
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Shared\obj\Debug\net8.0\SmartAuditorium.Shared.dll
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Shared\obj\Debug\net8.0\refint\SmartAuditorium.Shared.dll
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Shared\obj\Debug\net8.0\SmartAuditorium.Shared.pdb
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Shared\obj\Debug\net8.0\ref\SmartAuditorium.Shared.dll

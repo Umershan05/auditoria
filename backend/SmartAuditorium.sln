@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartAuditorium.API", "SmartAuditorium.API\SmartAuditorium.API.csproj", "{C870CE14-0855-44B9-A0B4-77A20CD66865}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartAuditorium.Application", "SmartAuditorium.Application\SmartAuditorium.Application.csproj", "{5F8A3CB0-FBE6-480A-808A-CA6248105E63}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartAuditorium.Domain", "SmartAuditorium.Domain\SmartAuditorium.Domain.csproj", "{80F8F11C-018B-45FE-8D38-31FA4F023AAD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartAuditorium.Infrastructure", "SmartAuditorium.Infrastructure\SmartAuditorium.Infrastructure.csproj", "{5AD7CD1B-76F8-497F-9896-A56688B2FFB9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartAuditorium.Shared", "SmartAuditorium.Shared\SmartAuditorium.Shared.csproj", "{9819E8C9-B2D1-41F3-A8AE-1B16DAF691D2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C870CE14-0855-44B9-A0B4-77A20CD66865}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C870CE14-0855-44B9-A0B4-77A20CD66865}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C870CE14-0855-44B9-A0B4-77A20CD66865}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C870CE14-0855-44B9-A0B4-77A20CD66865}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5F8A3CB0-FBE6-480A-808A-CA6248105E63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F8A3CB0-FBE6-480A-808A-CA6248105E63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F8A3CB0-FBE6-480A-808A-CA6248105E63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F8A3CB0-FBE6-480A-808A-CA6248105E63}.Release|Any CPU.Build.0 = Release|Any CPU
+		{80F8F11C-018B-45FE-8D38-31FA4F023AAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{80F8F11C-018B-45FE-8D38-31FA4F023AAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{80F8F11C-018B-45FE-8D38-31FA4F023AAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{80F8F11C-018B-45FE-8D38-31FA4F023AAD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5AD7CD1B-76F8-497F-9896-A56688B2FFB9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5AD7CD1B-76F8-497F-9896-A56688B2FFB9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5AD7CD1B-76F8-497F-9896-A56688B2FFB9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5AD7CD1B-76F8-497F-9896-A56688B2FFB9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9819E8C9-B2D1-41F3-A8AE-1B16DAF691D2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9819E8C9-B2D1-41F3-A8AE-1B16DAF691D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9819E8C9-B2D1-41F3-A8AE-1B16DAF691D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9819E8C9-B2D1-41F3-A8AE-1B16DAF691D2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

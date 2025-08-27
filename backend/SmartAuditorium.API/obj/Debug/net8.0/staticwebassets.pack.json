@@ -1,0 +1,77 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\umar\\Desktop\\Auditorium\\backend\\SmartAuditorium.API\\wwwroot\\uploads\\.gitkeep",
+      "PackagePath": "staticwebassets\\uploads\\.gitkeep"
+    },
+    {
+      "Id": "C:\\Users\\umar\\Desktop\\Auditorium\\backend\\SmartAuditorium.API\\wwwroot\\uploads\\04c4640a-36c0-47e4-99d0-2ca7b77567e3.jpg",
+      "PackagePath": "staticwebassets\\uploads\\04c4640a-36c0-47e4-99d0-2ca7b77567e3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\umar\\Desktop\\Auditorium\\backend\\SmartAuditorium.API\\wwwroot\\uploads\\262bb60f-c8da-4622-bc6a-2d0b39393580.jpg",
+      "PackagePath": "staticwebassets\\uploads\\262bb60f-c8da-4622-bc6a-2d0b39393580.jpg"
+    },
+    {
+      "Id": "C:\\Users\\umar\\Desktop\\Auditorium\\backend\\SmartAuditorium.API\\wwwroot\\uploads\\28bf6a11-5fab-44ee-bee4-7cfcb19740a1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\28bf6a11-5fab-44ee-bee4-7cfcb19740a1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\umar\\Desktop\\Auditorium\\backend\\SmartAuditorium.API\\wwwroot\\uploads\\432a3a48-7428-45a3-9063-44e4523bea96.jpg",
+      "PackagePath": "staticwebassets\\uploads\\432a3a48-7428-45a3-9063-44e4523bea96.jpg"
+    },
+    {
+      "Id": "C:\\Users\\umar\\Desktop\\Auditorium\\backend\\SmartAuditorium.API\\wwwroot\\uploads\\47277ca4-83d9-4b78-94e3-868ddb671874.jpg",
+      "PackagePath": "staticwebassets\\uploads\\47277ca4-83d9-4b78-94e3-868ddb671874.jpg"
+    },
+    {
+      "Id": "C:\\Users\\umar\\Desktop\\Auditorium\\backend\\SmartAuditorium.API\\wwwroot\\uploads\\81d804f8-beab-4334-a705-7f6602f0c17f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\81d804f8-beab-4334-a705-7f6602f0c17f.jpg"
+    },
+    {
+      "Id": "C:\\Users\\umar\\Desktop\\Auditorium\\backend\\SmartAuditorium.API\\wwwroot\\uploads\\9c5162da-ff71-436c-82a0-1f1728799ad1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\9c5162da-ff71-436c-82a0-1f1728799ad1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\umar\\Desktop\\Auditorium\\backend\\SmartAuditorium.API\\wwwroot\\uploads\\c760874a-9c3b-4e82-9e8c-754c70ce47e6.jpg",
+      "PackagePath": "staticwebassets\\uploads\\c760874a-9c3b-4e82-9e8c-754c70ce47e6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\umar\\Desktop\\Auditorium\\backend\\SmartAuditorium.API\\wwwroot\\uploads\\e0278a73-1758-47c3-9c36-704ab10a4d0c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e0278a73-1758-47c3-9c36-704ab10a4d0c.jpg"
+    },
+    {
+      "Id": "C:\\Users\\umar\\Desktop\\Auditorium\\backend\\SmartAuditorium.API\\wwwroot\\uploads\\ffd69416-aa4c-4546-a4d0-f42f98e87aff.jpg",
+      "PackagePath": "staticwebassets\\uploads\\ffd69416-aa4c-4546-a4d0-f42f98e87aff.jpg"
+    },
+    {
+      "Id": "C:\\Users\\umar\\Desktop\\Auditorium\\backend\\SmartAuditorium.API\\wwwroot\\web.config",
+      "PackagePath": "staticwebassets\\web.config"
+    },
+    {
+      "Id": "C:\\Users\\umar\\Desktop\\Auditorium\\backend\\SmartAuditorium.API\\wwwroot\\wwwroot\\uploads\\cbacdf36-e39f-4c16-a12c-60a2ddfe48e7.jpg",
+      "PackagePath": "staticwebassets\\wwwroot\\uploads\\cbacdf36-e39f-4c16-a12c-60a2ddfe48e7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\umar\\Desktop\\Auditorium\\backend\\SmartAuditorium.API\\wwwroot\\wwwroot\\uploads\\d6f589f0-f06f-4182-81a6-e2c0f37e27dd.jpg",
+      "PackagePath": "staticwebassets\\wwwroot\\uploads\\d6f589f0-f06f-4182-81a6-e2c0f37e27dd.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.SmartAuditorium.API.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.SmartAuditorium.API.props",
+      "PackagePath": "build\\SmartAuditorium.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.SmartAuditorium.API.props",
+      "PackagePath": "buildMultiTargeting\\SmartAuditorium.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.SmartAuditorium.API.props",
+      "PackagePath": "buildTransitive\\SmartAuditorium.API.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

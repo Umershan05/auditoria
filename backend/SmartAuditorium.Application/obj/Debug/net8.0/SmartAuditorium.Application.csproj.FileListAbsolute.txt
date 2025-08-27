@@ -1,0 +1,15 @@
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Application\bin\Debug\net8.0\SmartAuditorium.Application.deps.json
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Application\bin\Debug\net8.0\SmartAuditorium.Application.dll
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Application\bin\Debug\net8.0\SmartAuditorium.Application.pdb
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Application\bin\Debug\net8.0\SmartAuditorium.Domain.dll
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Application\bin\Debug\net8.0\SmartAuditorium.Domain.pdb
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Application\obj\Debug\net8.0\SmartAuditorium.Application.csproj.AssemblyReference.cache
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Application\obj\Debug\net8.0\SmartAuditorium.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Application\obj\Debug\net8.0\SmartAuditorium.Application.AssemblyInfoInputs.cache
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Application\obj\Debug\net8.0\SmartAuditorium.Application.AssemblyInfo.cs
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Application\obj\Debug\net8.0\SmartAuditorium.Application.csproj.CoreCompileInputs.cache
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Application\obj\Debug\net8.0\SmartAud.EB680EBD.Up2Date
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Application\obj\Debug\net8.0\SmartAuditorium.Application.dll
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Application\obj\Debug\net8.0\refint\SmartAuditorium.Application.dll
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Application\obj\Debug\net8.0\SmartAuditorium.Application.pdb
+C:\Users\umar\Desktop\Auditorium\backend\SmartAuditorium.Application\obj\Debug\net8.0\ref\SmartAuditorium.Application.dll
